@@ -3,6 +3,8 @@
 Demo Hospital Pharmacy website design by **TechoBit Technology** — multi-page website:
 Home, About Us, Stock List, Licence & Pharmacist, Services, Price List (PTR/PTC), FAQ and Contact.
 
+Theme: Institutional clinical — navy/white, crest logo, utility bar, PTR/PTC-first, formal serif
+
 - "Your Business Name" placeholder branding with sample licence, pharmacist, stock and PTR/PTC price data
 - Weekly updated, searchable medicine stock list
 - Mobile-first responsive design with sticky Call / WhatsApp bar
